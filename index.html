@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ma Première Page</title>
+  <meta name="description" content="Ma première page web moderne publiée sur GitHub Pages." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="#accueil">MaPremièrePage</a>
+    <nav class="nav-links" aria-label="Navigation principale">
+      <a href="#a-propos">À propos</a>
+      <a href="#etapes">Étapes</a>
+      <a href="#demo">Démo</a>
+    </nav>
+    <button id="theme-toggle" class="icon-btn" type="button" aria-label="Changer le thème" title="Changer le thème">
+      🌙
+    </button>
+  </header>
+
+  <main>
+    <section id="accueil" class="hero">
+      <span class="badge">✨ Publiée sur GitHub Pages</span>
+      <h1>Bienvenue sur ma <span class="gradient-text">première page web</span></h1>
+      <p class="subtitle">
+        Un point de départ simple, moderne et responsive pour apprendre le développement web
+        et partager mes projets en ligne.
+      </p>
+      <div class="cta-group">
+        <a href="#demo" class="btn btn-primary">Tester la démo</a>
+        <a href="https://github.com/azeapro/ma-premiere-page" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+          Voir le code sur GitHub
+        </a>
+      </div>
+    </section>
+
+    <section id="a-propos" class="section">
+      <h2>À propos de ce projet</h2>
+      <p class="section-intro">
+        Cette page est construite uniquement avec HTML, CSS et JavaScript — sans framework
+        lourd — pour rester rapide, lisible et facile à modifier.
+      </p>
+      <div class="grid">
+        <article class="card">
+          <div class="card-icon">🧱</div>
+          <h3>HTML5 sémantique</h3>
+          <p>Une structure claire et accessible pensée pour les navigateurs modernes et le mobile.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🎨</div>
+          <h3>CSS moderne</h3>
+          <p>Variables CSS, mise en page Flexbox/Grid et mode sombre intégré en quelques lignes.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">⚡</div>
+          <h3>JavaScript léger</h3>
+          <p>Des interactions simples pour rendre la page vivante tout en gardant un chargement instantané.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="etapes" class="section">
+      <h2>Prochaines idées</h2>
+      <ol class="steps-list">
+        <li>
+          <span class="step-num">01</span>
+          <div>
+            <h3>Personnaliser le contenu</h3>
+            <p>Modifie le titre, les textes et les couleurs directement dans <code>index.html</code> et <code>style.css</code>.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-num">02</span>
+          <div>
+            <h3>Ajouter une section projets</h3>
+            <p>Présente tes réalisations avec des liens vers tes autres dépôts GitHub.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-num">03</span>
+          <div>
+            <h3>Publier chaque mise à jour</h3>
+            <p>Chaque envoi (<code>git push</code>) sur la branche <code>main</code> met à jour le site automatiquement.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="demo" class="section">
+      <div class="demo-box">
+        <h2>Petite interaction</h2>
+        <p id="demo-message" class="demo-message">Clique sur le bouton pour afficher un message.</p>
+        <div class="demo-actions">
+          <button id="greet-btn" class="btn btn-primary" type="button">Dire bonjour</button>
+          <span class="counter-pill">Clics : <strong id="click-count">0</strong></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Créée par <strong>Lamine</strong> · Hébergée sur GitHub Pages</p>
+    <p class="footer-year" id="year"></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
